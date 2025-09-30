@@ -1,0 +1,104 @@
+    body {
+      scroll-behavior: smooth;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    /* Hero Section */
+    #hero {
+      height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: url("/media/code2.PNG") no-repeat center center fixed;
+      background-size: 100vw 90vh;
+      background-position-x: 50% ;
+      background-position-y: 50% ;
+      background-size: cover ;
+      /* background-blend-mode: darken; */
+     
+
+    }
+    #hero::before{
+      background: rgb(153, 21, 21);
+      content: "";
+      height: 100%;
+      opacity: 0.35;
+      position: absolute;
+      width: 100%;
+      z-index: -1;
+    }
+    .first{
+      background-color: rgb(43, 43, 43);
+      width: auto;
+      height: auto;
+      padding: 2% ;
+      opacity: 0.9;
+    }
+    /* Static Background Section */
+    #static-bg {
+      background: url('https://picsum.photos/1200/800?random=1') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      position: relative;
+      z-index: 1;
+    }
+    #static-bg::before {
+      content: '';
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(0,0,0,0.5);
+      z-index: -1;
+    }
+    /* Project Cards */
+    .project-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px 8px 0 0;
+    }
+    .project-card {
+      margin-bottom: 30px;
+      transition: transform 0.3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+    .status-badge {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      padding: 5px 10px;
+      font-size: 0.8rem;
+      border-radius: 4px;
+    }
+    .live-badge {
+      background-color: #28a745;
+      color: white;
+    }
+    .progress-badge {
+      background-color: #dc3545;
+      color: white;
+    }
+    /* Ongoing Projects Section */
+    #ongoing {
+      padding: 60px 0;
+      background: linear-gradient(135deg, #1c1c1c, #434343);
+      color: white;
+    }
+    /* Contact Section */
+    #contact {
+      padding: 60px 0;
+    }
+    footer {
+      padding: 20px 0;
+      text-align: center;
+      background: #f8f9fa;
+    }
+    svg{
+        height: 0.85rem;
+        background-color: rgb(235, 235, 235);
+        margin-bottom: 5px;
+    }
+    span{
+        color: gray;
+    }
